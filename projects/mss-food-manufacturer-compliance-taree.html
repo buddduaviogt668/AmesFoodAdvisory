@@ -356,7 +356,7 @@
     </li>
     <li><a href="/#about">About</a></li>
     
-    <li><a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="nav-cta">Book Scoping ($295)</a></li>
+    <li><a href="/book-your-session" class="nav-cta">Book a free call</a></li>
   </ul>
 </nav>
 <button class="ham-btn" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMobNav(this)">
@@ -392,7 +392,7 @@
   <a href="/suburb-directory">Locations</a>
   <a href="/#about">About AMES</a>
   
-  <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="mob-cta">Book Compliance Scoping</a>
+  <a href="/book-your-session" class="mob-cta">Book a free call</a>
 </div>
 <div class="ames-assistant-backdrop" id="ames-assistant" role="presentation" onclick="closeAmesAssistant(event)">
   <section class="ames-assistant-dialog" role="dialog" aria-modal="true" aria-labelledby="ames-assistant-title" onclick="event.stopPropagation()">
@@ -400,7 +400,7 @@
     <div class="ames-assistant-kicker">AMES AI enquiry assistant</div>
     <h2 id="ames-assistant-title">A clearer place<br><em>to start.</em></h2>
     <p>I’m AMES Food Advisory’s AI enquiry assistant. I can help gather a few details about your business and point you to the right next step.</p>
-    <p class="ames-assistant-disclosure"><span aria-hidden="true">&#10003;</span><span>I’m an AI assistant, not a food-safety consultant. For detailed advice, you can speak with the AMES team during the $295 + GST Compliance Scoping Session.</span></p>
+    <p class="ames-assistant-disclosure"><span aria-hidden="true">&#10003;</span><span>I’m an AI assistant, not a food-safety consultant. For detailed advice, you can speak with the AMES team on a free 15-min call.</span></p>
     <div class="ames-assistant-actions">
       <button type="button" class="ames-assistant-primary" onclick="startAmesVoice()">Start a voice chat &#127908;</button>
       <a class="ames-assistant-secondary" href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener">What Are My Options? &rarr; &#8599;</a>
@@ -476,7 +476,7 @@
           </div>
           <hr style="border: none; border-top: 1px solid var(--border-navy); margin: 2rem 0;">
           <p style="font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 1.5rem; line-height: 1.5;">Need similar results for your business?</p>
-          <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="btn-primary" style="width: 100%; justify-content: center; text-decoration: none;">Book Compliance Scoping</a>
+          <a href="/book-your-session" class="btn-primary" style="width: 100%; justify-content: center; text-decoration: none;">Book a free 15-min call &#8599;</a>
         </div>
       </div>
     </div>
@@ -529,7 +529,7 @@ function closeAmesAssistant(event){
 }
 function startAmesVoice(){
   var status=document.getElementById('ames-voice-status');
-  if(status) status.textContent='Voice chat is not connected yet. Please book the $295 + GST Compliance Scoping Session, send an enquiry, or call AMES directly.';
+  if(status) status.textContent='Voice chat is not connected yet. Please book a free 15-min call, send an enquiry, or call AMES directly.';
 }
 document.addEventListener('keydown',function(event){ if(event.key==='Escape') closeAmesAssistant(); });
 </script>
