@@ -17,7 +17,7 @@ const ACCREDITATION_LOGOS_HTML = `
         </div>
         <div class="logo-item" style="display: flex; align-items: center; gap: 0.5rem; font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy);">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--amber);"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
-          FOOD MANUFACTURING <span style="font-size:0.7rem; font-family:'Inter', sans-serif; font-weight:400; color:var(--ink-soft); vertical-align:middle; margin-left:2px;">(11+ Years Quality QA)</span>
+          FOOD MANUFACTURING <span style="font-size:0.7rem; font-family:'Inter', sans-serif; font-weight:400; color:var(--ink-soft); vertical-align:middle; margin-left:2px;">(20+ Years · incl. 11+ Years QA)</span>
         </div>
         <div class="logo-item" style="display: flex; align-items: center; gap: 0.5rem; font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy);">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--amber);"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
@@ -63,7 +63,7 @@ function head(title, desc, keywords, slug, sname, sdesc) {
     "@type": "LocalBusiness",
     "name": "AMES Food Advisory",
     "url": "https://www.amesfoodadvisory.com.au",
-    "telephone": "+61400000000",
+    "telephone": "+61278220109",
     "email": "ames.food.adv@gmail.com",
     "address": {
       "@type": "PostalAddress",
@@ -322,7 +322,7 @@ const SHARED_CSS = `
 
 const CREDS = `
 <div class="creds-bar"><div class="creds-track">
-  <span class="cred-pill">11+ Years Food Quality Experience</span>
+  <span class="cred-pill">20+ Years in Food Manufacturing</span>
   <span class="cred-pill">The Arnott's Group Background</span>
   <span class="cred-pill">TAE-Qualified Trainer</span>
   <span class="cred-pill">TAFE NSW Lecturer</span>
@@ -337,6 +337,7 @@ const FOOTER = `
 <footer><div class="footer-inner">
   <a href="/" class="footer-logo">AMES <span>Food Advisory</span></a>
   <div class="footer-copy">© 2026 AMES Food Advisory · Sydney, NSW</div>
+  <div class="footer-copy" style="margin-top:0.25rem;">AMES Food Advisory — food safety / HACCP consultancy. Not AMES Australia (migrant English).</div>
   <div class="footer-links">
     <a href="/#services">Services</a>
     <a href="/suburb-directory">Locations</a>
@@ -493,7 +494,7 @@ ${NAV_HTML}
     <h1>${p.h1}</h1>
     <p class="page-hero-sub">${p.sub}</p>
     <div class="hero-actions">
-      <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="btn-primary">Book the $295 + GST scoping session &#8599;</a>
+      <a href="/book-your-session" class="btn-primary">Book a free 15-min call &#8599;</a>
       ${p.cta_primary_url ? `<a href="${p.cta_primary_url}" class="btn-outline resource-btn">${p.cta_primary_text || 'Fixed-price packages'}</a>` : `<a href="/pricing" class="btn-outline">See fixed-price packages</a>`}
     </div>
   </div>
@@ -547,8 +548,8 @@ ${faqsHtml}
     <h2>Need clear, actionable <em>food safety</em> advice?</h2>
     <p>We work directly with your business to construct robust quality structures, training platforms, and audit preparedness tools.</p>
     <div class="cta-strip-actions">
-      <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="btn-primary">Arrange the $295 + GST scoping session &#8599;</a>
-      <a href="tel:+61400000000" class="btn-outline">Speak with a specialist</a>
+      <a href="/book-your-session" class="btn-primary">Book a free 15-min call &#8599;</a>
+      <a href="tel:+61278220109" class="btn-outline">Speak with a specialist</a>
     </div>
   </div>
 </div>
