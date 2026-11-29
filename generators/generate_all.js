@@ -338,7 +338,7 @@ ${NAV_HTML}
     <h1>${heroTitle}</h1>
     <p class="page-hero-sub">${heroSub}</p>
     <div class="hero-actions">
-      <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener" class="btn-primary">Book the $295 + GST scoping session &#8599;</a>
+      <a href="/book-your-session" class="btn-primary">Book a free 15-min call &#8599;</a>
       <a href="/free-compliance-checklist-nsw" class="btn-outline resource-btn">Free Compliance Checklist</a>
     </div>
   </div>
@@ -368,7 +368,7 @@ ${bodyContent}
       <a href="/pricing">Pricing</a>
       <a href="/suburb-directory">Locations</a>
       <a href="/free-resources">Free Resources</a>
-      <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener">Book the $295 + GST scoping session &#8599;</a>
+      <a href="/book-your-session">Book a free call</a>
     </div>
   </div>
 </footer>

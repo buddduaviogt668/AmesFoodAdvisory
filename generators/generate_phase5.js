@@ -151,7 +151,7 @@ ${bodyContent}
       <a href="/pricing">Pricing</a>
       <a href="/suburb-directory">Locations</a>
       <a href="/the-vault">The Vault</a>
-      <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener">Book the $295 + GST scoping session &#8599;</a>
+      <a href="/book-your-session">Book a free call</a>
     </div>
   </div>
 </footer>
@@ -195,7 +195,7 @@ const pages = [
       <p>If you are ready to elevate your business to the Tier-1 standard, we are ready to help.</p>
 
       <div style="text-align: center; margin-top: 3rem;">
-        <a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" class="btn-primary" target="_blank" rel="noopener">Book the $295 + GST scoping session &#8599;</a>
+        <a href="/book-your-session" class="btn-primary">Book a free 15-min call &#8599;</a>
       </div>
     </div>
     `
@@ -293,7 +293,7 @@ const pages = [
 
       <h2 style="margin-top: 3rem;">Failing the Checklist?</h2>
       <p>If you answered "No" to any of the questions above, you are at risk of a council fine or a warning notice. AMES Food Advisory provides mock audits and compliance coaching to fix these gaps permanently.</p>
-      <p><a href="https://buy.stripe.com/28EaEW3HXd2j89faQmgIo06" target="_blank" rel="noopener">Book the $295 + GST Compliance Scoping Session &#8599;</a></p>
+      <p><a href="/book-your-session">Book a free call</a></p>
     </div>
     `
   },
