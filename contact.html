@@ -28,7 +28,7 @@
 html{scroll-behavior:smooth;}
 body{font-family:'Inter',sans-serif;background:var(--stone);color:var(--ink);line-height:1.6;overflow-x:hidden;}
 a{text-decoration:none;color:inherit;}
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,117,31,0.15);padding:0 2rem;height:58px;display:flex;align-items:center;justify-content:space-between;}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:1001;height:36px;background:var(--amber);color:var(--navy-deep);display:flex;align-items:center;justify-content:center;gap:1.5rem;padding:0 1rem;font-size:0.78rem;font-weight:600;white-space:nowrap;overflow:hidden;}.topbar a{color:var(--navy-deep);text-decoration:none;}.topbar a:hover{text-decoration:underline;}@media(max-width:640px){.topbar .topbar-hours{display:none;}.topbar{gap:1rem;font-size:0.72rem;}}nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,117,31,0.15);padding:0 2rem;height:58px;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{display:flex;align-items:center;text-decoration:none;}
 .nav-logo-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--white);}
 .nav-logo-adv{color:var(--amber);font-style:italic;font-weight:400;} 
@@ -45,7 +45,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.
 .drop-divider{height:1px;background:rgba(255,255,255,0.06);margin:0.35rem 0;}
 .nav-cta{background:var(--amber)!important;color:var(--navy)!important;padding:0.45rem 1.1rem!important;border-radius:5px!important;font-weight:600!important;font-size:0.8rem!important;margin-left:0.5rem;}
 .nav-cta:hover{background:var(--amber-dim)!important;}.nav-phone{text-decoration:none;font-size:0.82rem;font-weight:400;color:rgba(255,255,255,0.6);letter-spacing:0.01em;padding:0 0.85rem;height:58px;display:flex;align-items:center;gap:0.25rem;transition:color 0.2s;}.nav-phone:hover{color:var(--white);}
-.page-hero{background:var(--navy-deep);padding:8rem 2rem 5rem;position:relative;overflow:hidden;}
+.page-hero{background:var(--navy-deep);padding:10rem 2rem 5rem;position:relative;overflow:hidden;}
 .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 85% 50%,rgba(212,117,31,0.09) 0%,transparent 65%);}
 .page-hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);opacity:0.4;}
 .hero-inner{position:relative;z-index:1;max-width:860px;margin:0 auto;}
@@ -97,7 +97,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.
 .data-table th{background:var(--navy);color:var(--white);padding:0.65rem 1rem;text-align:left;font-size:0.74rem;font-weight:600;letter-spacing:0.05em;}
 .data-table td{padding:0.65rem 1rem;border-bottom:1px solid var(--stone-dark);color:var(--ink-mid);vertical-align:top;line-height:1.5;}
 .data-table tr:nth-child(even) td{background:rgba(245,241,235,0.45);}
-.sidebar{position:sticky;top:76px;}
+.sidebar{position:sticky;top:112px;}
 .sidebar-cta{background:var(--navy);border-radius:10px;padding:1.5rem;text-align:center;margin-bottom:1rem;}
 .sidebar-cta p{font-size:0.82rem;color:rgba(255,255,255,0.52);line-height:1.6;margin-bottom:1rem;}
 .sidebar-cta .btn-primary{width:100%;justify-content:center;font-size:0.82rem;padding:0.7rem 1rem;}
@@ -190,7 +190,7 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
   .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: 0.3s; margin: 5px 0; }
   @media (max-width: 900px) {
     .nav-toggle { display: block; }
-    .nav-links { display: none; position: fixed; top: 58px; left: 0; right: 0; bottom: 0; background: rgba(19,30,40,0.98); flex-direction: column; padding: 2rem 1.5rem; overflow-y: auto; z-index: 999; }
+    .nav-links { display: none; position: fixed; top: 94px; left: 0; right: 0; bottom: 0; background: rgba(19,30,40,0.98); flex-direction: column; padding: 2rem 1.5rem; overflow-y: auto; z-index: 999; }
     .nav-links.open { display: flex !important; }
     .nav-links li { width: 100%; }
     .nav-links a { display: block; padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); white-space: normal !important; }
@@ -315,6 +315,13 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
 </script>
 </head>
 <body>
+<!-- TOPBAR — header bar: email + phone above the menu on every page -->
+<div class="topbar">
+  <span><strong>Ames Food Advisory</strong> &mdash; HACCP Consultant Sydney</span>
+  <span>Email: <a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a></span>
+  <span>Phone: <a href="tel:+61278220109">(02) 7822 0109</a></span>
+  <span class="topbar-hours">Mon&ndash;Fri 9am&ndash;5pm</span>
+</div>
 <nav>
  <a href="/" class="nav-logo">
  <span class="nav-logo-name">AMES <span class="nav-logo-adv">Food Advisory</span></span>
@@ -383,30 +390,25 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
  <li><a href="/#about">About</a></li>
  <li><a href="/contact">Contact</a></li>
  <li><a href="tel:+61278220109" class="nav-cta">&#128222; (02) 7822 0109</a></li>
- <li><a href="/book-your-session" class="nav-phone">Book a free call</a></li>
+ <li><a href="mailto:ames.food.adv@gmail.com?subject=Free%2015-minute%20call" class="nav-phone">Book a free call</a></li>
  </ul>
 </nav>
 <div class="page-hero">
  <div class="hero-inner">
  <div class="breadcrumb"><a href="/">Home</a><span>&rsaquo;</span> <span class="bc-cur">Contact</span></div>
  <div class="eyebrow">Get in touch</div>
- <h1>Contact <em>AMES Food Advisory</em></h1>
- <p class="hero-sub">Whether you need a HACCP plan, food safety training, or just want to understand your compliance obligations — start with a free 15-min call. No obligations, no sales pitch.</p>
+ <h1>Start with a <em>free 15-minute call.</em></h1>
+ <p class="hero-sub">Not sure what your food business needs? Email us to book a free 15-minute call. Tell us what you make, where you sell it, and what is worrying you, and we will tell you straight whether you need a HACCP plan, a Food Safety Program, or nothing yet. The call is free, and there is no obligation to go any further.</p>
+ <div class="hero-actions">
+ <a href="mailto:ames.food.adv@gmail.com?subject=Free%2015-minute%20call" class="btn-primary">Email us to book your free call &#8599;</a>
+ </div>
  </div>
 </div>
 <div class="contact-section">
  <div class="contact-grid">
  <div class="contact-info">
- <h2>Let's talk about your food safety</h2>
- <p>AMES Food Advisory works with cafes, restaurants, food manufacturers, caterers, and food startups across Sydney and NSW. Every engagement starts with understanding your specific situation — your menu, your operation, your compliance gaps.</p>
- <p>The fastest way to get started is a free 15-min call. We'll discuss your business, identify your key compliance requirements, and outline how AMES can help. If you need a written scope, the next step is the $295 + GST Compliance Scoping Session, credited back in full if you proceed.</p>
- <div class="contact-method">
- <div class="contact-icon">&#10003;</div>
- <div>
- <div class="contact-method-label">Book a call</div>
- <div class="contact-method-value"><a href="/book-your-session">Free 15-min call</a></div>
- </div>
- </div>
+ <h2>Start with a free 15-minute call</h2>
+ <p>You do not need to know what you need before you contact us. Working that out is the point of the call. Email <a href="mailto:ames.food.adv@gmail.com" style="color:var(--amber-dim);text-decoration:underline;">ames.food.adv@gmail.com</a> to book, and Ann-Marie will set up a Google Meet session. You will get a straight answer on what your business needs, what it does not need, and what it would cost to fix — with no obligation to go further.</p>
  <div class="contact-method">
  <div class="contact-icon">&#10003;</div>
  <div>
@@ -417,33 +419,65 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
  <div class="contact-method">
  <div class="contact-icon">&#10003;</div>
  <div>
- <div class="contact-method-label">Service area</div>
- <div class="contact-method-value">Sydney & Greater NSW &mdash; on-site in Sydney. Remote consulting available Australia-wide for document and training work.</div>
+ <div class="contact-method-label">Phone</div>
+ <div class="contact-method-value"><a href="tel:+61278220109">(02) 7822 0109</a></div>
  </div>
  </div>
  <div class="contact-method">
  <div class="contact-icon">&#10003;</div>
  <div>
- <div class="contact-method-label">Response time</div>
- <div class="contact-method-value">We reply within 2 business hours, Mon–Fri 9am–5pm.</div>
+ <div class="contact-method-label">Hours</div>
+ <div class="contact-method-value">Monday to Friday, 9am to 5pm</div>
+ </div>
+ </div>
+ <div class="contact-method">
+ <div class="contact-icon">&#10003;</div>
+ <div>
+ <div class="contact-method-label">Replies</div>
+ <div class="contact-method-value">Within 2 business hours</div>
+ </div>
+ </div>
+ <div class="contact-method">
+ <div class="contact-icon">&#10003;</div>
+ <div>
+ <div class="contact-method-label">Based in</div>
+ <div class="contact-method-value">Sydney, NSW</div>
+ </div>
+ </div>
+ <div class="contact-method">
+ <div class="contact-icon">&#10003;</div>
+ <div>
+ <div class="contact-method-label">Service area</div>
+ <div class="contact-method-value">On-site in Sydney. Remote Australia-wide for document and training work.</div>
  </div>
  </div>
  <div class="calendly-cta">
- <p>The fastest way to get started &mdash; book a free 15-min call directly.</p>
- <a href="/book-your-session" class="btn-primary">Book a free 15-min call &#8599;</a>
+ <p>The fastest way to get started &mdash; email us to book a free 15-minute call.</p>
+ <a href="mailto:ames.food.adv@gmail.com?subject=Free%2015-minute%20call" class="btn-primary">Email us to book your free call &#8599;</a>
  </div>
+ <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:400;color:var(--navy);margin:2rem 0 0.75rem;">What happens after you email us</h3>
+ <ol style="margin:0 0 0 1.25rem;padding:0;">
+ <li style="font-size:0.93rem;color:var(--ink-mid);line-height:1.75;margin-bottom:0.5rem;font-weight:300;"><strong>Step 1 &mdash; You email us.</strong> Send your enquiry to <a href="mailto:ames.food.adv@gmail.com" style="color:var(--amber-dim);text-decoration:underline;">ames.food.adv@gmail.com</a>. Tell us a little about your business and what you need help with. If you would rather book the free call straight away, say so in the email.</li>
+ <li style="font-size:0.93rem;color:var(--ink-mid);line-height:1.75;margin-bottom:0.5rem;font-weight:300;"><strong>Step 2 &mdash; We reply within 2 business hours, Monday to Friday, 9am to 5pm.</strong> Ann-Marie will confirm your free 15-minute call and set up a Google Meet session.</li>
+ <li style="font-size:0.93rem;color:var(--ink-mid);line-height:1.75;margin-bottom:0.5rem;font-weight:300;"><strong>Step 3 &mdash; The free call.</strong> We talk through your situation and tell you straight what you need, and what you do not need.</li>
+ <li style="font-size:0.93rem;color:var(--ink-mid);line-height:1.75;margin-bottom:0.5rem;font-weight:300;"><strong>Step 4 &mdash; The next step, only if you need it.</strong> If you need a written scope and a fixed-price quote, the next step is the Compliance Scoping Session, $295 + GST, credited back in full when you proceed. If you do not need it, we will tell you that too.</li>
+ </ol>
  </div>
  <div class="contact-form-card">
- <h3>Send us a message — we'll reply within 2 business hours, Mon–Fri 9am–5pm</h3>
- <p>Prefer to write? Fill in the form below and we'll get back to you within 2 business hours, Mon–Fri 9am–5pm.</p>
+ <h3>Send us an enquiry</h3>
+ <p>Prefer to write? Fill in the form below. We reply within 2 business hours, Monday to Friday, 9am to 5pm.</p>
  <form name="contact" method="POST" action="https://formspree.io/f/xvznvvjd" id="contact-form">
  <div class="form-group">
- <label class="form-label" for="name">Your name *</label>
+ <label class="form-label" for="name">Name *</label>
  <input class="form-input" type="text" id="name" name="name" required placeholder="e.g. Sarah Chen">
  </div>
  <div class="form-group">
- <label class="form-label" for="email">Email address *</label>
+ <label class="form-label" for="email">Email *</label>
  <input class="form-input" type="email" id="email" name="email" required placeholder="hello@yourbusiness.com.au">
+ </div>
+ <div class="form-group">
+ <label class="form-label" for="phone">Phone (optional)</label>
+ <input class="form-input" type="tel" id="phone" name="phone" placeholder="Your phone number">
  </div>
  <div class="form-group">
  <label class="form-label" for="business">Business name</label>
@@ -479,12 +513,12 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
  </select>
  </div>
  <div class="form-group">
- <label class="form-label" for="message">Message</label>
- <textarea class="form-textarea" id="message" name="message" placeholder="Tell us about your food safety situation ? what you need, any upcoming audits or inspections, and any specific concerns."></textarea>
+ <label class="form-label" for="message">What do you need help with? *</label>
+ <textarea class="form-textarea" id="message" name="message" required placeholder="Tell us about your food safety situation — what you need, any upcoming audits or inspections, and any specific concerns."></textarea>
  </div>
  <input type="hidden" name="_subject" value="New enquiry from AMES Food Advisory website">
  <input type="hidden" name="_next" value="https://www.amesfoodadvisory.com.au/contact">
- <button type="submit" class="form-submit">Send Message ?</button>
+ <button type="submit" class="form-submit">Send my enquiry</button>
  <p id="form-status" style="margin-top:0.75rem;font-size:0.83rem;text-align:center;display:none;"></p>
  </form>
  </div>
@@ -498,6 +532,7 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
   </a>
  <div class="footer-copy">&copy; 2026 AMES Food Advisory &middot; Sydney, NSW</div>
   <div class="footer-copy" style="margin-top:0.25rem;">AMES Food Advisory — food safety / HACCP consultancy. Not AMES Australia (migrant English).</div>
+  <div class="footer-copy" style="margin-top:0.25rem;">Ames Food Advisory &mdash; Sydney, NSW. On-site in Sydney, remote Australia-wide for document and training work. <a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a> &middot; <a href="tel:+61278220109">(02) 7822 0109</a></div>
  <div class="footer-phone">
  <a href="tel:+61278220109">&#128222; (02) 7822 0109</a>
  <span class="footer-phone-divider">&middot;</span>
@@ -536,11 +571,11 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
  btn.style.display = 'none';
  status.style.display = 'block';
  status.style.color = '#1C6B3A';
- status.textContent = '✓ Message sent — we'll be in touch within 2 business hours, Mon–Fri 9am–5pm.';
+ status.textContent = 'Thank you. Your enquiry has been received. We reply within 2 business hours, Monday to Friday, 9am to 5pm. If you would like to talk sooner, email ames.food.adv@gmail.com to book a free 15-minute call.';
  } else { throw new Error('failed'); }
  }).catch(function(){
  btn.disabled = false;
- btn.textContent = 'Send Message ?';
+ btn.textContent = 'Send my enquiry';
  status.style.display = 'block';
  status.style.color = '#B91C1C';
  status.textContent = 'Something went wrong. Please email ames.food.adv@gmail.com directly.';
