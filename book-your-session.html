@@ -12,14 +12,14 @@
 <meta name="geo.region" content="AU-NSW">
 <meta name="geo.placename" content="Sydney, New South Wales">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Book Your Compliance Scoping Session | AMES Food Advisory">
+<meta property="og:title" content="Book Your Free 15-Min Call | AMES Food Advisory">
 <meta property="og:description" content="Book a free 15-min call with Ames Food Advisory and get clear, written next steps for your NSW food business.">
 <meta property="og:url" content="https://www.amesfoodadvisory.com.au/book-your-session">
 <meta property="og:site_name" content="AMES Food Advisory">
 <meta property="og:locale" content="en_AU">
 <meta property="og:image" content="https://www.amesfoodadvisory.com.au/assets/og-image-default.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Free 15-Min Call","description":"A free 15-minute call for NSW food businesses. Find out if you need a HACCP plan or food safety program — no $295 to talk to us. If you need a written scope, the next step is a $295 + GST Compliance Scoping Session, credited in full if you proceed.","provider":{"@type":"Organization","name":"AMES Food Advisory","url":"https://www.amesfoodadvisory.com.au"},"areaServed":"New South Wales"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.amesfoodadvisory.com.au/"},{"@type":"ListItem","position":2,"name":"Book Your Compliance Scoping Session","item":"https://www.amesfoodadvisory.com.au/book-your-session"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.amesfoodadvisory.com.au/"},{"@type":"ListItem","position":2,"name":"Book Your Free 15-Min Call","item":"https://www.amesfoodadvisory.com.au/book-your-session"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -36,8 +36,14 @@
 html{scroll-behavior:smooth;}
 body{font-family:'Inter',sans-serif;background:var(--stone);color:var(--ink);line-height:1.6;overflow-x:hidden;}
 a{text-decoration:none;color:inherit;}
+/* ── TOPBAR (header bar: email + phone above the menu on every page) ── */
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1001; height: 36px; background: var(--amber); color: var(--navy-deep); display: flex; align-items: center; justify-content: center; gap: 1.5rem; padding: 0 1rem; font-size: 0.78rem; font-weight: 600; white-space: nowrap; overflow: hidden; }
+.topbar a { color: var(--navy-deep); text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+@media (max-width: 640px) { .topbar .topbar-hours { display: none; } .topbar { gap: 1rem; font-size: 0.72rem; } }
+
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,117,31,0.15);padding:0 2rem;height:58px;display:flex;align-items:center;justify-content:space-between;}
+nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(19,30,40,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,117,31,0.15);padding:0 2rem;height:58px;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{display:flex;align-items:center;text-decoration:none;}
 .nav-logo-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--white);}
 .nav-logo-adv{color:var(--amber);font-style:italic;font-weight:400;}
@@ -219,7 +225,7 @@ footer{background:var(--navy-deep);border-top:1px solid rgba(212,117,31,0.1);pad
 .footer-links a:hover{color:var(--amber);}
 @media(max-width:1024px){.offer-inner{grid-template-columns:1fr;}.offer-card{position:static;}}
 @media(max-width:768px){
- .nav-links{display:none;position:fixed;top:58px;left:0;right:0;bottom:0;background:rgba(19,30,40,0.98);flex-direction:column;padding:2rem 1.5rem;overflow-y:auto;z-index:999;}
+ .nav-links{display:none;position:fixed;top:94px;left:0;right:0;bottom:0;background:rgba(19,30,40,0.98);flex-direction:column;padding:2rem 1.5rem;overflow-y:auto;z-index:999;}
  .nav-links.open{display:flex!important;}
  .nav-links li{width:100%;}
  .nav-links a{display:block;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.08);white-space:normal!important;height:auto;}
@@ -297,7 +303,6 @@ body.sticky-on{padding-bottom:64px;}
 .nav-cta,.nav-links a{white-space:nowrap!important;}
 .nav-logo,.nav-links{flex-shrink:0!important;}
 </style>
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <style>
 .container{max-width:1100px;margin:0 auto;}
 .book-hero{background:var(--navy-deep);color:var(--white);padding:7rem 1.5rem 3.5rem;text-align:center;}
@@ -336,6 +341,14 @@ ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--amber);
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WE0FLYZLBP"></script>
 </head>
 <body>
+<!-- TOPBAR — header bar: email + phone above the menu on every page -->
+<div class="topbar">
+  <span><strong>Ames Food Advisory</strong> &mdash; HACCP Consultant Sydney</span>
+  <span>Email: <a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a></span>
+  <span>Phone: <a href="tel:+61278220109">(02) 7822 0109</a></span>
+  <span class="topbar-hours">Mon&ndash;Fri 9am&ndash;5pm</span>
+</div>
+
 <nav>
  <a href="/" class="nav-logo">
  <span class="nav-logo-name">AMES <span class="nav-logo-adv">Food Advisory</span></span>
@@ -407,7 +420,7 @@ ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--amber);
  <li><a href="/#about">About</a></li>
  <li><a href="/contact">Contact</a></li>
  <li><a href="tel:+61278220109" class="nav-cta">&#128222; (02) 7822 0109</a></li>
- <li><a href="/book-your-session" class="nav-phone">Book a free call</a></li>
+ <li><a href="mailto:ames.food.adv@gmail.com?subject=Free%2015-minute%20call" class="nav-phone">Book a free call</a></li>
   </ul>
 </nav>
 
@@ -415,25 +428,28 @@ ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--amber);
   <div class="container">
     <div class="book-kicker">Free 15-min call &mdash; no payment needed</div>
     <h1>Book your <em>free 15-min call</em></h1>
-    <p class="book-hero-sub">In 15 focused minutes you'll find out if you need a HACCP plan, a Food Safety Program, or nothing yet — plus the exact next steps for your NSW food business.</p>
+    <p class="book-hero-sub">Email us, tell us a little about your business, and Ann-Marie will set up a Google Meet session at a time that suits you. There is no charge for the call and no obligation afterwards.</p>
     <span class="book-note">No $295 to talk to us &nbsp;&middot;&nbsp; If you need a written scope, the $295 + GST scoping session is next — credited in full if you proceed</span>
   </div>
 </section>
 <div class="calendar-slot" id="book-your-action">
   <div class="steps">
-    <div class="step done"><div class="num">1</div><h3>Book a free 15-min call</h3><p>Pick your time in the calendar below — no payment needed. You'll get a confirmation email instantly, and can reschedule or cancel in one click.</p></div>
-    <div class="step"><div class="num">2</div><h3>If you need a written scope</h3><p>Step 2 is the $295 + GST Compliance Scoping Session (45 minutes, credited in full if you proceed) — we research your situation and deliver a written scope with a fixed-price quote.</p></div>
-    <div class="step"><div class="num">3</div><h3>Advice comes first</h3><p>Before the call we research your food business type and NSW obligations, so the 15 focused minutes give you a straight answer on what you actually need.</p></div>
+    <div class="step done"><div class="num">1</div><h3>Email us to book</h3><p>Email <a href="mailto:ames.food.adv@gmail.com" style="color:var(--amber);font-weight:600;">ames.food.adv@gmail.com</a> and Ann-Marie will reply within 2 business hours, Monday to Friday, 9am to 5pm, with a Google Meet time for your free 15-minute call. No charge, no obligation.</p></div>
+    <div class="step"><div class="num">2</div><h3>The free call</h3><p>On the call we talk through your business and your situation, and tell you honestly what you need and what you do not — plus the exact next steps for your NSW food business.</p></div>
+    <div class="step"><div class="num">3</div><h3>If you need a written scope</h3><p>The $295 + GST Compliance Scoping Session (45 minutes, credited in full if you proceed) — we research your situation and deliver a written scope with a fixed-price quote.</p></div>
   </div>
 
   <div class="cal-wrap">
     <div class="cal-head">
       <div class="book-kicker">Free 15-min call &bull; 15 minutes</div>
-      <h2>Choose a time that works for you</h2>
-      <p>No payment needed. If you proceed to a written scope, the $295 + GST scoping fee is credited in full.</p>
+      <h2>Email us to book your free call</h2>
+      <p>There is no charge for the call and no obligation afterwards. If all you have is a question, ask it &mdash; you do not need to book anything, and you do not need to pay anything to contact us.</p>
     </div>
-    <div class="calendly-inline-widget" data-url="https://calendly.com/ames-food-adv/scoping-call-15-mins" style="min-width:320px;height:650px;"></div>
-    <span class="fallback">Calendar not loading? <a href="https://calendly.com/ames-food-adv/scoping-call-15-mins" target="_blank" rel="noopener">Open the booking page directly &#8599;</a></span>
+    <div style="text-align:center;">
+      <a class="btn-primary" href="mailto:ames.food.adv@gmail.com?subject=Free%2015-minute%20call">Email us to book your free call</a>
+      <p style="margin-top:1.1rem;font-size:0.9rem;color:var(--ink-soft);">Email: <a href="mailto:ames.food.adv@gmail.com" style="color:var(--amber);font-weight:600;">ames.food.adv@gmail.com</a> &nbsp;&middot;&nbsp; Phone: <a href="tel:+61278220109" style="color:var(--amber);font-weight:600;">(02) 7822 0109</a></p>
+      <p style="margin-top:0.4rem;font-size:0.82rem;color:var(--ink-soft);">Ann-Marie replies within 2 business hours, Monday to Friday, 9am to 5pm, with a Google Meet time.</p>
+    </div>
   </div>
 </div>
 
@@ -452,11 +468,11 @@ ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--amber);
     <div class="book-kicker">Before the call</div>
     <h2>Questions or need to reschedule?</h2>
     <div class="col-body">
-      <p>Use the confirmation email from Calendly to change or cancel your time. If anything doesn't look right, reach us directly:</p>
+      <p>To change or cancel your time, just email us. If anything doesn't look right, reach us directly:</p>
       <ul class="check">
         <li>Email: <a href="mailto:ames.food.adv@gmail.com" style="color:var(--amber);font-weight:600;">ames.food.adv@gmail.com</a></li>
         <li>Phone: <a href="tel:+61278220109" style="color:var(--amber);font-weight:600;">(02) 7822 0109</a></li>
-        <li>Not sure the booking went through? Get in touch and we'll check within 2 business hours, Mon–Fri 9am–5pm.</li>
+        <li>Not sure your email came through? Get in touch and we'll check within 2 business hours, Mon–Fri 9am–5pm.</li>
       </ul>
     </div>
   </div>
@@ -466,27 +482,31 @@ ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--amber);
   <h2>Would you rather start with an enquiry?</h2>
   <p>Tell us your situation and we'll confirm whether a free call or a scoping session is the right first step.</p>
   <a class="btn" href="/contact">Send an enquiry &#8599;</a>
-  <span class="alt">Already booked? <a href="/#about">Learn about the AMES approach</a> while you wait.</span>
+  <span class="alt">Already emailed us? <a href="/#about">Learn about the AMES approach</a> while you wait.</span>
 </div>
 <footer>
- <div class="footer-inner">
- <a href="/" class="footer-logo">AMES <span>Food Advisory</span></a>
- <div class="footer-copy">&copy; 2026 AMES Food Advisory &middot; Sydney, NSW</div>
+  <div class="footer-inner">
+    <a href="/" class="footer-logo">
+    <span class="footer-logo-name">AMES <span class="footer-logo-adv">Food Advisory</span></span>
+    <span class="footer-logo-tag">NSW&nbsp;&middot;&nbsp;HACCP&nbsp;&middot;&nbsp;FOOD CONSULTANTS</span>
+  </a>
+    <div class="footer-copy">&#169; 2026 AMES Food Advisory &middot; Sydney, NSW</div>
   <div class="footer-copy" style="margin-top:0.25rem;">AMES Food Advisory — food safety / HACCP consultancy. Not AMES Australia (migrant English).</div>
- <div class="footer-phone"><a href="tel:+61278220109">&#128222; (02) 7822 0109</a><span class="footer-phone-divider">&middot;</span><a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a></div>
- <div class="footer-links">
- <a href="/#services">Services</a>
- <a href="/food-safety-training-sydney">Training</a>
- <a href="/blog">Blog</a>
- <a href="/pricing">Pricing</a>
- <a href="/suburb-directory">Locations</a>
- <a href="/#about">About</a>
- <a href="/privacy-policy">Privacy</a>
- <a href="/terms-of-service">Terms</a>
- </div>
- </div>
+  <div class="footer-copy" style="margin-top:0.25rem;">Ames Food Advisory &mdash; Sydney, NSW. On-site in Sydney, remote Australia-wide for document and training work. <a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a> &middot; <a href="tel:+61278220109">(02) 7822 0109</a></div>
+    <div class="footer-phone">
+      <a href="tel:+61278220109">&#128222; (02) 7822 0109</a>
+      <span class="footer-phone-divider">&middot;</span>
+      <a href="mailto:ames.food.adv@gmail.com">ames.food.adv@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/pricing">Pricing</a>
+      <a href="/#services">Services</a>
+      <a href="/#resources">Guides</a>
+      <a href="/suburb-directory">Locations</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
 </footer>
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script>
  window.dataLayer = window.dataLayer || [];
  function gtag(){dataLayer.push(arguments);}
